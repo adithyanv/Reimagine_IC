@@ -1,0 +1,35 @@
+{
+  "name": "intelligent-context-data-360",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "next": "^15.0.0",
+    "typescript": "^5.3.3",
+    "@types/react": "^19.0.0",
+    "@types/node": "^20.10.0",
+    "tailwindcss": "^4.0.0",
+    "postcss": "^8.4.31",
+    "autoprefixer": "^10.4.16",
+    "@tailwindcss/postcss": "^4.0.0",
+    "jsforce": "^2.0.0",
+    "zustand": "^4.4.7",
+    "@tanstack/react-query": "^5.25.0",
+    "lucide-react": "^0.307.0",
+    "recharts": "^2.10.0",
+    "react-dropzone": "^14.2.3",
+    "react-markdown": "^9.0.1",
+    "clsx": "^2.0.0",
+    "tailwind-merge": "^2.2.0"
+  },
+  "devDependencies": {
+    "@types/jsforce": "^1.11.15"
+  }
+}
